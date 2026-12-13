@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "nowplaying",
+  "version": "${version}",
+  "name": "Now Playing",
+  "description": "Translucent Spotify player with controls, queue and search, plus a TikFinity follower alert.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.nowplaying.NowPlayingClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
